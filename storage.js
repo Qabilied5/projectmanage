@@ -3972,4 +3972,531 @@ Banten, Indonesia</p>
 </div>
 `,
   },
+  {
+    id: "code-5",
+    title: "Game MageWar - Battle",
+    lang: "html-css-js",
+    url: "https://magewar.gamer.gd/",
+    previewImage: null,
+    content: `No Code Available from me!`,
+  },
+  {
+    id: "code-6",
+    title: "Qoovy - Play Your Local Music",
+    lang: "html-css-js",
+    url: "https://qoovy.free.nf/",
+    previewImage: null,
+    content: `No Code Available from me!`,
+  },
+  {
+    id: "code-7",
+    title: "Indotrading - Profile Widget Design",
+    lang: "html-css",
+    url: "",
+    previewImage:
+      "https://i.postimg.cc/FFM5tKtD/Screenshot-2026-04-18-200116.png",
+    content: `COMPANY PROFILE
+
+<style type="text/css">.btn-modern{
+    display: inline-block;
+    padding: 10px 22px;
+    background: linear-gradient(135deg,#e53935,#ff6b6b);
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-modern:hover{
+    background: linear-gradient(135deg,#c62828,#e53935);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.company-profile{
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    line-height: 1.7;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.company-profile h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.company-profile p{
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.company-profile strong{
+    color: #e53935;
+}
+</style>
+<div class="company-profile">
+<h2 style="text-align: left;"><strong>PT. ARMSCOATING INDO</strong></h2>
+
+<p><strong>PT. ??</strong> Teks Deskripsi 1</p>
+
+<p>Teks Deskripsi 2</p>
+<a class="btn-modern" href="##">Informasi Lebih Lanjut &rarr; </a></div>
+
+
+-- IMAGE MODERN
+
+<div class="img-modern"><img alt="image" src="##" /></div>
+<style type="text/css">.img-modern{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    padding: 12px;
+}
+
+.img-modern img{
+    width: 100%;
+    max-width: 320px; /* ukuran normal desktop */
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.img-modern img:hover{
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+@media (max-width: 480px){
+    .img-modern img{
+        max-width: 220px; /* diperkecil di HP */
+        border-radius: 10px;
+    }
+}
+</style>`,
+  },
+  {
+    id: "code-8",
+    title: "Indontrading - WDGT COMPRO Flex",
+    lang: "html-css",
+    url: "",
+    previewImage:
+      "https://i.postimg.cc/8cJSRF2y/Screenshot-2026-04-18-200843.png",
+    content: `COMPRO 1 PAKET DISPLAY FLEX
+
+
+<style type="text/css">/* Wrapper Layout */
+.wrapper-modern{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Image */
+.img-modern{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.img-modern img{
+    width: 100%;
+min-width: 350px;
+    max-width: 300px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.img-modern img:hover{
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+/* Company Profile */
+.company-profile{
+    flex: 2;
+    padding: 30px;
+    background: #f4f9ff;
+    border-radius: 12px;
+    line-height: 1.7;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.company-profile h2{
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #1e3a8a;
+}
+
+.company-profile p{
+    margin-bottom: 15px;
+    color: #334155;
+}
+
+.company-profile strong{
+    color: #1e88e5;
+}
+
+/* Button */
+.btn-modern{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 22px;
+    background: linear-gradient(135deg,#42a5f5,#90caf9);
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-modern:hover{
+    background: linear-gradient(135deg,#1e88e5,#42a5f5);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* Responsive (Mobile → jadi column) */
+@media (max-width: 768px){
+    .wrapper-modern{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .company-profile{
+        padding: 25px;
+    }
+
+    .img-modern img{
+        max-width: 220px;
+    }
+}
+</style>
+<div class="wrapper-modern"><!-- Image -->
+<div class="img-modern"><img alt="image" src="http://image1ws.indotrading.com/s3/webp/s3/webp/co15104/personalwebsite/f41d4f84-7f55-4555-9162-494a1ca0a49a.webp" /></div>
+<!-- Company Profile -->
+
+<div class="company-profile">
+<h2><strong>PD. Garuda Jaya Tehnik</strong></h2>
+
+<p><strong>PD. Garuda Jaya Tehnik</strong> adalah agen dan distributor yang bergerak di bidang mesin, peralatan pertanian, pompa, dan genset. Berdiri sejak tahun 2000, perusahaan ini menyediakan berbagai produk berkualitas seperti generator, mesin diesel, mesin las, dan peralatan industri dari merek terpercaya seperti Firman dan Ruby Series.</p>
+
+<p>Dengan jangkauan distribusi ke seluruh Indonesia, perusahaan berkomitmen memberikan produk berkualitas, harga kompetitif, serta layanan yang cepat dan terpercaya untuk mendukung kebutuhan operasional Anda.</p>
+<a class="btn-modern" href="https://www.anekagensetmurah.com/about">More Information &rarr;</a></div>
+</div>`,
+  },
+  {
+    id: "code-9",
+    title: "Indotrading - WDGT 3 Card New",
+    lang: "html-css",
+    url: "",
+    previewImage:
+      "https://i.postimg.cc/J4zT2V0q/Screenshot-2026-04-18-201328.png",
+    content: `New 3 Card information - idt-ecommerce3 top TEMPALTE
+
+<style>
+.container-card{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.card{
+    width: 300px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #fff5f5;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    font-family: Arial, sans-serif;
+    border-top: 4px solid #e53935;
+}
+
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(229,57,53,0.2);
+}
+
+.card h3{
+    margin-bottom: 10px;
+    color: #c62828;
+    font-size: 18px;
+}
+
+.card p{
+    font-size: 14px;
+    color: #444;
+    line-height: 1.6;
+}
+</style>
+
+<div class="container-card">
+
+    <div class="card">
+        <h3>Profil Perusahaan</h3>
+        <p>Vatten Valve Group adalah perusahaan global asal Jerman yang fokus pada pengembangan dan produksi katup kontrol otomatis seperti ball valve, butterfly valve, dan regulating valve untuk berbagai industri strategis.</p>
+    </div>
+
+</div>`,
+  },
+  {
+    id: "code-10",
+    title: "Indotrading 3 Height Card",
+    lang: "html-css",
+    url: "",
+    previewImage:
+      "https://i.postimg.cc/RV2cQjHL/Screenshot-2026-04-18-201513.png",
+    content: `
+<div class="thumbnail">
+<div><a href="https://en.chemicare-laboratory.co.id/microbial-count-plate-208419"><img alt="Produk Microbial" src="http://image1ws.indotrading.com/s3/webp/s3/webp/co286148/personalwebsite/0f9ac9ec-aea3-475b-98f9-b7102632b071.webp" /></a></div>
+
+<div class="caption">
+<h4 style="text-align: center;">Caption Teks</h4>
+
+<div style="text-align: center;">&nbsp;</div>
+
+<h3 style="text-align: center;">Nama Produk</h3>
+
+<p style="text-align: center;">Deskripsi Singkat Teks</p>
+
+<p style="text-align: center;"><a href="https://en.chemicare-laboratory.co.id/microbial-count-plate-208419">Selengkapnya</a></p>
+</div>
+</div>`,
+  },
+  {
+    id: "code-11",
+    title: "Indotrading - Compro Bawah",
+    lang: "html-css",
+    url: "https://www.solarnesia.com/",
+    previewImage: null,
+    content: `- COMPANY PROFILE BAGIAN BAWAH VER 2
+
+<style type="text/css">.company-wrapper{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#333;
+}
+
+.company-header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.company-header h2{
+    font-size:32px;
+    margin-bottom:10px;
+    color:#00b050;
+}
+
+.company-header p{
+    max-width:750px;
+    margin:auto;
+    line-height:1.7;
+    color:#555;
+}
+
+.company-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.company-card{
+    background:#ffffff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    border-top:4px solid #00b050;
+    transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.company-card:hover{
+    transform:scale(1.05);
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.company-card h3{
+    margin-bottom:10px;
+    font-size:20px;
+    color:#00b050;
+}
+
+.company-card p{
+    line-height:1.7;
+    font-size:15px;
+}
+
+.product-list{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    font-size:14px;
+}
+
+.product-list div{
+    background:#e8f7ee;
+    padding:10px 12px;
+    border-radius:6px;
+}
+
+.contact-box{
+    background:#e8f7ee;
+    padding:20px;
+    border-radius:10px;
+    font-size:14px;
+}
+</style>
+<div class="company-wrapper">
+<div class="company-header">
+<h2>Vendor First Aid Kits &amp; Emergency Medical Equipment</h2>
+
+<p><strong>Caduceus, LLC</strong> menyediakan berbagai perlengkapan <strong>first aid kits, tourniquet, dan emergency medical equipment</strong> yang dirancang untuk kebutuhan darurat, outdoor, otomotif, dan aplikasi taktis.</p>
+</div>
+
+<div class="company-grid">
+<div class="company-card">
+<h3>Tentang Perusahaan</h3>
+
+<p>Berbasis di <strong>Moscow, Russia</strong>, Caduceus merupakan distributor resmi produk pertolongan pertama modern dengan desain praktis, tangguh, dan siap digunakan dalam berbagai situasi darurat di lapangan.</p>
+</div>
+
+<div class="company-card">
+<h3>Produk Utama</h3>
+
+<div class="product-list">
+<div>Hemostatic Tourniquet</div>
+
+<div>First Aid Kits</div>
+
+<div>Modular Medical Pouches</div>
+
+<div>Evacuation Slings</div>
+</div>
+</div>
+
+<div class="company-card">
+<h3>Keunggulan</h3>
+
+<p>✔ Produk original distributor resmi<br />
+✔ Desain untuk penggunaan lapangan<br />
+✔ Cocok untuk sipil, otomotif &amp; outdoor<br />
+✔ Standar keselamatan terpercaya</p>
+</div>
+
+<div class="company-card contact-box">
+<h3>Kontak</h3>
+
+<p><strong>Caduceus, LLC</strong></p>
+
+<p><strong>📍Alamat</strong><br />
+Kiyevskoye Shosse, 22nd Km, 4, Building 2<br />
+Premise 68н/2 Moscow 108811<br />
+Moscow, Russia</p>
+</div>
+</div>
+</div>`,
+  },
+  {
+    id: "code-1",
+    title: "Indotrading - Youtube Widget",
+    lang: "html-css",
+    url: "",
+    previewImage: null,
+    content: `- YOUTUBE WIDGET
+
+<style type="text/css">.profile-title{
+    max-width:500px;
+    margin:40px auto 20px auto;
+    text-align:center;
+    position:relative;
+}
+
+.profile-title h3{
+    font-size:28px;
+    font-weight:700;
+    margin:0;
+    color:#222;
+}
+
+/* garis modern */
+.profile-title::after{
+    content:"";
+    width:60px;
+    height:4px;
+    background:#ff0000;
+    display:block;
+    margin:12px auto 0 auto;
+    border-radius:10px;
+}
+</style>
+<div class="profile-title">
+<h3>Profile Kami</h3>
+</div>
+<style type="text/css">.youtube-modern {
+    max-width: 500px;
+    margin: auto;
+}
+
+.youtube-frame {
+margin-bottom: 30px;
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.youtube-frame:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+.youtube-frame iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+</style>
+<div class="youtube-modern">
+<div class="youtube-frame"><iframe allowfullscreen="" src="https://www.youtube.com/embed/9tK2EqX47EA" title="YouTube video player"></iframe></div>
+</div>`
+ }
+
+  // Last code 11
+  // Lang: html-css-js, html, css, js, html-css
 ];
+
+// BUAT CLONING
+//  {
+//     id: "code-1",
+//     title: "Masro 4 Box Image",
+//     lang: "html-css",
+//     url: "https://www.solarnesia.com/",
+//     previewImage: null,
+//     content: `<!doctype html>`
+//  }

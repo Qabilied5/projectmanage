@@ -77,7 +77,7 @@ function renderCards(list) {
       langLabel = `<div class="dot js"></div><span>JavaScript</span>`;
     } else if (project.lang === "css") {
       langLabel = `<div class="dot css" style="background:#264de4"></div><span>CSS</span>`;
-    } else if (project.lang === "mixed") {
+    } else if (project.lang === "html-css-js") {
       langLabel = `<div class="dot mixed" style="background:#f7df1e"></div><span>HTML, JS, CSS</span>`;
     } else if (project.lang === "html-css") {
       langLabel = `<div class="dot mixed" style="background:#f7df1e"></div><span>HTML, CSS</span>`;
