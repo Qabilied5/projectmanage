@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qabil Code Library</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-vsc-dark-plus.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24">
+            <polyline points="16 18 22 12 16 6" />
+            <polyline points="8 6 2 12 8 18" />
+          </svg>
+        </div>
+        <span class="logo-text"><span>qabil</span>.showcase</span>
+      </div>
+
+      <div class="topbar-center">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            class="search-input"
+            id="searchInput"
+            type="text"
+            placeholder="Search projects..."
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <span class="tag-pill active" data-filter="all">All</span>
+        <span class="tag-pill" data-filter="html">HTML</span>
+        <span class="tag-pill" data-filter="js">JS</span>
+        <div class="avatar">Q</div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="breadcrumb">
+        <span>~</span>
+        <span class="sep">/</span>
+        <span>projects</span>
+        <span class="sep">/</span>
+        <span class="active">showcase</span>
+      </div>
+      <h1 class="hero-title"><span class="hi">Qabil Code</span> Library</h1>
+      <p class="hero-sub">
+        // Kumpulan project dan source code frontend
+        <span
+          style="
+            font-family: &quot;DM Sans&quot;, sans-serif;
+            font-size: larger;
+            font-weight: bold;
+            color: rgb(39, 100, 141);
+          "
+          >Qabil</span
+        >
+      </p>
+      <div class="stats-row">
+        <div class="stat-badge">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 3h18v18H3z" />
+            <path d="M9 9l3 3-3 3M13 15h3" />
+          </svg>
+          <strong id="statTotal">3</strong> projects
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-badge">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 8v4l3 3" />
+          </svg>
+          Updated
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-badge">
+          <svg viewBox="0 0 24 24">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+            />
+          </svg>
+          <strong>Frontend</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN -->
+    <main class="main-wrap">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="html">HTML</button>
+          <button class="filter-btn" data-filter="css">CSS</button>
+          <button class="filter-btn" data-filter="js">JS</button>
+          <span class="count-label" id="countLabel">3 repositories</span>
+        </div>
+        <div class="view-toggle">
+          <button class="view-btn active" id="btnGrid" title="Grid view">
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="7" />
+              <rect x="14" y="3" width="7" height="7" />
+              <rect x="14" y="14" width="7" height="7" />
+              <rect x="3" y="14" width="7" height="7" />
+            </svg>
+          </button>
+          <button class="view-btn" id="btnList" title="List view">
+            <svg viewBox="0 0 24 24">
+              <line x1="8" y1="6" x2="21" y2="6" />
+              <line x1="8" y1="12" x2="21" y2="12" />
+              <line x1="8" y1="18" x2="21" y2="18" />
+              <line x1="3" y1="6" x2="3.01" y2="6" />
+              <line x1="3" y1="12" x2="3.01" y2="12" />
+              <line x1="3" y1="18" x2="3.01" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid-container" id="projectGrid"></div>
+    </main>
+
+    <!-- MODAL -->
+    <div id="codeModal" class="modal">
+      <div class="modal-content">
+        <!-- Modal window chrome -->
+        <div class="modal-topbar">
+          <div class="modal-chrome-dots">
+            <div class="chrome-dot r"></div>
+            <div class="chrome-dot y"></div>
+            <div class="chrome-dot g"></div>
+          </div>
+          <div class="modal-tab">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+              />
+              <polyline points="14 2 14 8 20 8" />
+            </svg>
+            <span id="modalTabName">index.html</span>
+          </div>
+          <div class="modal-actions">
+            <button class="btn-copy" id="btnCopy">
+              <svg viewBox="0 0 24 24">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path
+                  d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                />
+              </svg>
+              Copy
+            </button>
+            <button class="btn-modal-close" onclick="closeModal()">
+              ESC / Tutup
+            </button>
+          </div>
+        </div>
+
+        <!-- Modal header -->
+        <div class="modal-header">
+          <div class="modal-title-wrap">
+            <h3 class="modal-title" id="modalTitle">Source Code</h3>
+            <span class="modal-subtitle">// View source</span>
+          </div>
+          <span class="modal-lang-badge">HTML</span>
+        </div>
+
+        <!-- Code -->
+        <div class="code-wrap">
+          <div class="line-numbers" id="lineNumbers"></div>
+          <pre><code id="codeViewer" class="language-html"></code></pre>
+        </div>
+
+        <!-- Status bar -->
+        <div class="modal-statusbar">
+          <div class="status-item">
+            <div class="s-dot"></div>
+            Ready
+          </div>
+          <div class="status-item" id="statusLines">0 lines</div>
+          <div class="status-item" id="statusChars">0 chars</div>
+          <div class="status-item" style="margin-left: auto">UTF-8</div>
+          <div class="status-item">HTML</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="previewPopup" class="modal-code">
+      <div class="modal-content preview-full">
+        <div class="modal-header">
+          <div class="tab-active">Live Preview</div>
+          <button class="btn-close" onclick="closePreviewPopup()">
+            &times;
+          </button>
+        </div>
+        <div class="preview-container">
+          <div id="popupLoader" class="loader-overlay">
+            <div class="loader-spinner"></div>
+            <span>Memuat Preview...</span>
+          </div>
+          <iframe id="popupIframe" src="" frameborder="0"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="logic.js"></script>
+    <script src="storage.js"></script>
+  </body>
+</html>
